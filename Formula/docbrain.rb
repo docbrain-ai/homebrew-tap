@@ -1,16 +1,16 @@
 class Docbrain < Formula
   desc "AI-powered documentation intelligence CLI"
   homepage "https://github.com/docbrain-ai/docbrain"
-  version "1.6.7"
+  version "1.6.8"
   license "BSL-1.1"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/docbrain-ai/docbrain/releases/download/v1.6.7/docbrain-darwin-arm64"
-      sha256 "c4887362f615789baaf3256d0f65edd844bf4b66bcba13de98612ade994d03fc"
+      url "https://github.com/docbrain-ai/docbrain/releases/download/v1.6.8/docbrain-darwin-arm64"
+      sha256 "8de4d90c625b1134e18e19d724b4cd10530d0a6db1888f61a67d8c1f82a6694f"
     else
-      url "https://github.com/docbrain-ai/docbrain/releases/download/v1.6.7/docbrain-darwin-amd64"
-      sha256 "2ec84cf0b955d11ebbc0ca8aced5e5d156dc59b8c86aea0401d70cb5abd1c710"
+      url "https://github.com/docbrain-ai/docbrain/releases/download/v1.6.8/docbrain-darwin-amd64"
+      sha256 "20388c395b0633c8aaee0021c3f4e58772ac208ca8178078e85a249896d1a992"
     end
   end
 
@@ -26,8 +26,8 @@ class Docbrain < Formula
     # that says nothing about architecture. brew's own unsupported-arch
     # error is the honest answer until the binary exists.
     depends_on arch: :x86_64
-    url "https://github.com/docbrain-ai/docbrain/releases/download/v1.6.7/docbrain-linux-amd64"
-    sha256 "0da2576c57f6dff47bfc38571199cd5db6cd256b1c796cd7e3a160b59914e954"
+    url "https://github.com/docbrain-ai/docbrain/releases/download/v1.6.8/docbrain-linux-amd64"
+    sha256 "cd973e5cd9c62116e971f89d83dc14322276682b5ede9c93de01361fecacec6a"
   end
 
   def install
